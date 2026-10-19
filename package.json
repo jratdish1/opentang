@@ -111,7 +111,8 @@
     },
     "overrides": {
       "tailwindcss>nanoid": "3.3.7",
-      "proxy-addr": "^2.0.8"
+      "proxy-addr": "^2.0.8",
+      "source-map-js": "^1.2.2"
     }
   }
 }
